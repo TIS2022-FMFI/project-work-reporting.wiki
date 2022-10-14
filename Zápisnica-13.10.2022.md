@@ -9,8 +9,8 @@ Dohodnutie stretnutia so zadávateľom - splnené (dátum stretnutia: 14.10.2022
 * ### dohoda o prebežnom obsahu/kostre katalógu požiadaviek
 * ### predbežná štruktúra dokumentu:
 <pre>
-1.1 introduction
-1.2 scope of product
+    1.1 introduction
+    1.2 scope of product
     1.3 definitions
     1.4 references (clockify, RPA Blue Prism?, odkaz na repozitár, BOGE, SAP)
     1.5 overview of the remainder of the document
@@ -19,7 +19,7 @@ Dohodnutie stretnutia so zadávateľom - splnené (dátum stretnutia: 14.10.2022
     2.2 product functions
     2.3 user characteristics
     2.4 general constraints (nedostupnosť API do SAPu -> nutnosť použiť RPA,
-                                zaužívané používanie Clockifx)
+                                zaužívané používanie Clockify)
     2.5 assumptions and dependencies (potreba servera s pripojením na internet, ktorý beží nepretržite
                                         prístup používateľa na internet a webové rozhranie
                                         nainštalovaný SAP v PC, špeciálne rozhranie pre administrátora
